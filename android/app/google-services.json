@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "504068980232",
+    "firebase_url": "https://digital-detox-f999e-default-rtdb.firebaseio.com",
+    "project_id": "digital-detox-f999e",
+    "storage_bucket": "digital-detox-f999e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504068980232:android:ac2a5a9753dc4ef57f1bbd",
+        "android_client_info": {
+          "package_name": "com.example.digital_detox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaW0X7_gRa-pdvV3A_2CLzCFYIayP8LWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504068980232:android:284600f49c67ee077f1bbd",
+        "android_client_info": {
+          "package_name": "com.example.digital_detox_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaW0X7_gRa-pdvV3A_2CLzCFYIayP8LWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504068980232:android:7699d935c3132be37f1bbd",
+        "android_client_info": {
+          "package_name": "com.focuszen.digitaldetox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaW0X7_gRa-pdvV3A_2CLzCFYIayP8LWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
