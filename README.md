@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🌱 Build Healthier Digital Habits & Improve Productivity
+###  🌱 Reclaim Your Time. Improve Your Focus. Build Better Digital Habits.
 
 A smart digital wellbeing application that helps users monitor screen time, reduce distractions, improve focus, and maintain a balanced relationship with technology.
 
@@ -140,3 +140,5 @@ flutter run
 ## ⭐ Support
 
 If you found this project useful, consider giving it a star ⭐ on GitHub.
+
+💙 Building Healthier Digital Habits Through Technology
