@@ -1,4 +1,4 @@
-# 📵 Digital Detox Management System
+# 📵 Cross-Platform Digital Detox Management System
 
 <div align="center">
 
